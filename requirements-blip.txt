@@ -1,0 +1,4 @@
+# Optional: real vision-language captions (BLIP). ~1GB model download on first use.
+torch
+transformers
+pillow
